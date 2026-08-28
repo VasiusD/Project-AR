@@ -1,0 +1,8 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python.defaultInterpreterPath": "E:\\Project AR\\sdxl-venv\\Scripts\\python.exe",
+    "terminal.integrated.env.windows": {
+        "PATH": "E:\\Project AR\\sdxl-venv\\Scripts;${env:PATH}"
+    }
+}

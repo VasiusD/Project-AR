@@ -1,0 +1,9 @@
+models/
+pip-cache/
+sdxl-venv/
+**/__pycache__/
+*.pyc
+.env
+*.token
+*.key
+SDXL_Project/image/

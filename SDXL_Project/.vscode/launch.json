@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SDXL Generator",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "python": "E:\\Project AR\\sdxl-venv\\Scripts\\python.exe",
+            "console": "integratedTerminal",
+            "env": {
+                "HF_HOME": "E:\\Project AR\\models\\huggingface"
+            }
+        }
+    ]
+}
